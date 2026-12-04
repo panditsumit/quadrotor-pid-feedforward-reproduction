@@ -1,0 +1,14 @@
+name: drones
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - pybullet
+  - numpy
+  - scipy
+  - matplotlib
+  - pillow
+  - pip
+  - pip:
+      - gymnasium
+      - transforms3d

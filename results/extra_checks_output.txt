@@ -1,0 +1,15 @@
+(1) Case D, z clip 1.2: mean height error per 10 s window
+     20-30  s: -1.59 cm
+     40-50  s: -0.70 cm
+     60-70  s: -0.31 cm
+     90-100 s: -0.09 cm
+    110-120 s: -0.04 cm
+(2) period 5 s, feed-forward=False: RMS 18.17 cm
+(2) period 5 s, feed-forward=True: RMS 3.0 cm
+(2) 50% payload: mean height error -9.99 cm
+(3) PYB              feed-forward=False: RMS 9.55 cm
+(3) PYB              feed-forward=True: RMS 1.1 cm
+(3) PYB_DRAG         feed-forward=False: RMS 10.06 cm
+(3) PYB_DRAG         feed-forward=True: RMS 0.96 cm
+(3) PYB_GND_DRAG_DW  feed-forward=False: RMS 9.72 cm
+(3) PYB_GND_DRAG_DW  feed-forward=True: RMS 1.09 cm
